@@ -1,0 +1,10 @@
+{
+    "name": "gabemoon/php-new-year-countdown",
+    "description": "Virada do ano por fuso horário em PHP: horário local, instante em UTC e contagem regressiva com DateTimeImmutable e DateTimeZone.",
+    "type": "project",
+    "require": { "php": ">=8.2" },
+    "require-dev": { "phpunit/phpunit": "^11.0" },
+    "autoload": { "psr-4": { "NewYearCountdown\\": "src/" } },
+    "autoload-dev": { "psr-4": { "NewYearCountdown\\Tests\\": "tests/" } },
+    "scripts": { "demo": "php demo.php", "test": "phpunit" }
+}
